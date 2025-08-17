@@ -1,0 +1,2 @@
+# bodoques
+IA generativa
